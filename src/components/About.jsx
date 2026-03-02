@@ -42,6 +42,9 @@ const About = () => {
 
           {/* Skills */}
           <div className="flex flex-wrap gap-3">
+             <span className="bg-cyan-500 px-4 py-2 rounded-lg text-sm">
+              Java
+            </span>
             <span className="bg-cyan-500 px-4 py-2 rounded-lg text-sm">
               HTML
             </span>

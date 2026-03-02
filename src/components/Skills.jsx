@@ -6,7 +6,8 @@ FaJs,
 FaReact,
 FaNodeJs,
 FaGitAlt,
-FaGithub
+FaGithub,
+FaJava
 } from "react-icons/fa";
 
 import { SiExpress, SiMongodb, SiTailwindcss } from "react-icons/si";
@@ -14,6 +15,7 @@ import { SiExpress, SiMongodb, SiTailwindcss } from "react-icons/si";
 function Skills() {
 
 const skills = [
+{ icon:<FaJava />, name:"Java"},
 { icon:<FaHtml5 />, name:"HTML" },
 { icon:<FaCss3Alt />, name:"CSS" },
 { icon:<FaJs />, name:"JavaScript" },
